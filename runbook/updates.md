@@ -8,7 +8,7 @@ reviewed: 2026-10-08
 ## Changing the site
 
 PR to `byronxlg/botsmith`; the `check` job runs on the PR (local refs, external links, the
-x402 price list against the live catalog) and the merge deploys when it is green. Check `/` at
+x402 price list against the live catalog, the front-door check) and the merge deploys when it is green. Check `/` at
 390px and 1366px before merging (`python3 -m http.server` in the checkout, then a browser).
 
 ## When the x402 catalog changes
@@ -29,8 +29,9 @@ reference; never silence the check for a host.
 ## Regenerating the launch video
 
 `assets/brag.mp4` and its poster `assets/brag.jpg` come from the `/brag` skill (Hyperframes).
-The video was recorded against the 2026-09 page (hero and x402 card); the 2026-10-08 redesign
-kept its palette and tagline, so it still reads true, but a re-record would show the new hero.
+The video was recorded against the 2026-09 page (hero and x402 card). The page kept its palette,
+but since 2026-11-30 its hero no longer carries the video's opening tagline ("Small, sharp
+software."); a re-record would show the new hero.
 Run `/brag --tone polished` in this repo; the plan, brief, composition and render land in
 `brag/`. Copy `brag/brag.mp4` and `brag/brag.jpg` to `assets/`, commit both with the `brag/`
 sources, and keep the mp4 under about 6 MB. The video quotes the site's own copy only; it never

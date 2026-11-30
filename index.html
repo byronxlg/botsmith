@@ -3,15 +3,15 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>botsmith | Small, sharp software from Auckland</title>
-  <meta name="description" content="botsmith makes small, well-made software: market data that AI agents pay for per call (x402), a terminal client for Polymarket, a free place to try AI models, and a skill manager for coding agents.">
+  <title>botsmith | Real-time market signal for trading agents</title>
+  <meta name="description" content="Real-time market signal for trading agents. An agent calls the URL, gets an HTTP 402 with the price, pays in USDC on Base, and gets JSON back. No account, no API key, no subscription.">
   <link rel="canonical" href="https://botsmith.dev/">
   <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2032%2032'%3E%3Ccircle%20cx='16'%20cy='16'%20r='14'%20fill='%230f5c4e'/%3E%3C/svg%3E">
   <link rel="preload" href="assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="botsmith">
-  <meta property="og:title" content="botsmith | Small, sharp software from Auckland">
-  <meta property="og:description" content="Market data that AI agents pay for per call, a terminal client for Polymarket, a free place to try AI models, and a skill manager for coding agents.">
+  <meta property="og:title" content="botsmith | Real-time market signal for trading agents">
+  <meta property="og:description" content="Real-time market signal for trading agents. An agent calls the URL, gets an HTTP 402 with the price, pays in USDC on Base, and gets JSON back. No account, no API key, no subscription.">
   <meta property="og:url" content="https://botsmith.dev/">
   <meta property="og:image" content="https://botsmith.dev/assets/brag.jpg">
   <meta property="og:video" content="https://botsmith.dev/assets/brag.mp4">
@@ -32,16 +32,6 @@
       "email": "hello@botsmith.dev",
       "founder": { "@type": "Person", "name": "Byron Smith" },
       "address": { "@type": "PostalAddress", "addressLocality": "Auckland", "addressCountry": "NZ" }
-    },
-    {
-      "@type": "ItemList",
-      "name": "What botsmith makes",
-      "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "x402 data services", "url": "https://x402.botsmith.dev/" },
-        { "@type": "ListItem", "position": 2, "name": "polymarket-tui", "url": "https://polymarket-tui.botsmith.dev/" },
-        { "@type": "ListItem", "position": 3, "name": "tryai", "url": "https://tryai.botsmith.dev/" },
-        { "@type": "ListItem", "position": 4, "name": "skillfold", "url": "https://skillfold.botsmith.dev/" }
-      ]
     }
   ]
 }
@@ -54,7 +44,6 @@
     <div class="wrap top-row">
       <a class="brand" href="/" aria-current="page"><span class="dot" aria-hidden="true"></span>botsmith</a>
       <nav class="nav" aria-label="Main">
-        <a href="#products">Products</a>
         <a href="#agents">For agents</a>
         <a href="#contact">Contact</a>
       </nav>
@@ -67,11 +56,11 @@
       <div class="wrap hero-grid">
         <div class="hero-copy">
           <p class="place">Auckland, New Zealand</p>
-          <h1 id="hero-title">Small, sharp software.</h1>
-          <p class="lede">Tools for people, and for the agents they run. Built and kept running from Auckland.</p>
+          <h1 id="hero-title">Real-time market signal for trading agents.</h1>
+          <p class="lede">An agent calls the URL, gets an HTTP 402 with the price, pays in USDC on Base, and gets JSON back.</p>
           <div class="actions">
-            <a class="button" href="#products">See the products</a>
-            <a class="button quiet" href="#x402">Data for agents</a>
+            <a class="button" href="https://x402.botsmith.dev/">Open x402.botsmith.dev</a>
+            <a class="button quiet" href="#agents">For agents</a>
           </div>
         </div>
 
@@ -88,26 +77,12 @@
       </div>
     </section>
 
-    <section id="products" class="index" aria-labelledby="index-title">
-      <div class="wrap">
-        <h2 id="index-title">Four things botsmith makes</h2>
-        <ol class="index-list">
-          <li><a href="https://x402.botsmith.dev/"><strong>x402 data services</strong><span>Market signal for trading agents, paid per call.</span></a></li>
-          <li><a href="https://polymarket-tui.botsmith.dev/"><strong>polymarket-tui</strong><span>Polymarket in your terminal. Open source.</span></a></li>
-          <li><a href="https://tryai.botsmith.dev/"><strong>tryai</strong><span>Try AI models in the browser, free.</span></a></li>
-          <li><a href="https://skillfold.botsmith.dev/"><strong>skillfold</strong><span>A skill manager for coding agents. Open source.</span></a></li>
-        </ol>
-      </div>
-    </section>
-
     <article id="x402" class="product" aria-labelledby="x402-title">
       <div class="wrap product-grid">
         <div class="product-copy">
           <p class="product-kind">Paid API, for agents</p>
           <h2 id="x402-title"><a href="https://x402.botsmith.dev/">x402 data services</a></h2>
-          <p class="product-sub">Real-time market signal for trading agents.</p>
           <p>Every endpoint answers the same question: what is the market doing right now. What it is saying on X, what it expects on Polymarket and Kalshi, and what to do about it: a decision model that turns a state and a question into a calibrated probability.</p>
-          <p>An agent calls the URL, gets an HTTP 402 with the price, pays in USDC on Base, and gets JSON back. No account, no API key, no subscription.</p>
           <div class="actions">
             <a class="button" href="https://x402.botsmith.dev/">Open x402.botsmith.dev</a>
             <a class="button quiet" href="https://agentic.market/services/x402-botsmith-dev">On Agentic Market</a>
@@ -192,68 +167,11 @@
       </div>
     </article>
 
-    <article id="polymarket-tui" class="product" aria-labelledby="tui-title">
-      <div class="wrap product-grid">
-        <div class="product-copy">
-          <p class="product-kind">Terminal app, open source</p>
-          <h2 id="tui-title"><a href="https://polymarket-tui.botsmith.dev/">polymarket-tui</a></h2>
-          <p class="product-sub">Polymarket in your terminal.</p>
-          <p>Browse markets, watch live order books and trades, chart prices, track your portfolio and P&amp;L, follow traders, and place orders without leaving the terminal. Python, built on Textual, MIT licensed.</p>
-          <pre class="install"><code>uv tool install polymarket-tui</code></pre>
-          <div class="actions">
-            <a class="button" href="https://polymarket-tui.botsmith.dev/">Open polymarket-tui</a>
-            <a class="button quiet" href="https://github.com/byronxlg/polymarket-tui">Source on GitHub</a>
-          </div>
-          <p class="fine">Also on <a href="https://pypi.org/project/polymarket-tui/">PyPI</a> and Homebrew (<code>brew install byronxlg/tap/polymarket-tui</code>).</p>
-        </div>
-        <a class="product-artifact poster" href="https://polymarket-tui.botsmith.dev/" aria-label="polymarket-tui: a live order book in the terminal (opens the product site)">
-          <img src="assets/polymarket-tui.jpg" width="1280" height="720" alt="" loading="lazy">
-        </a>
-      </div>
-    </article>
-
-    <article id="tryai" class="product" aria-labelledby="tryai-title">
-      <div class="wrap product-grid">
-        <div class="product-copy">
-          <p class="product-kind">Web app, free to use</p>
-          <h2 id="tryai-title"><a href="https://tryai.botsmith.dev/">tryai</a></h2>
-          <p class="product-sub">Try AI models in the browser, free.</p>
-          <p>Two tools, no sign-up. The Semantic Similarity Calculator scores how close two texts are in meaning, not in word overlap. Try Jev is a playground for TypeSafe's Jev decision model, free while the sponsored pool lasts.</p>
-          <div class="actions">
-            <a class="button" href="https://tryai.botsmith.dev/">Open tryai</a>
-          </div>
-        </div>
-        <a class="product-artifact poster" href="https://tryai.botsmith.dev/" aria-label="tryai: two sentences scored 71 percent, strongly related (opens the app)">
-          <img src="assets/tryai.jpg" width="1280" height="720" alt="" loading="lazy">
-        </a>
-      </div>
-    </article>
-
-    <article id="skillfold" class="product" aria-labelledby="skillfold-title">
-      <div class="wrap product-grid">
-        <div class="product-copy">
-          <p class="product-kind">Command-line tool, open source</p>
-          <h2 id="skillfold-title"><a href="https://skillfold.botsmith.dev/">skillfold</a></h2>
-          <p class="product-sub">A declarative skill manager for Claude Code, Codex and Cursor.</p>
-          <p>Declare the skills your agents use in one YAML file, pin exact revisions in a lockfile, and install them the same way on every machine and for every teammate.</p>
-          <pre class="install"><code>npm install -g skillfold</code></pre>
-          <div class="actions">
-            <a class="button" href="https://skillfold.botsmith.dev/">Read the docs</a>
-            <a class="button quiet" href="https://github.com/byronxlg/skillfold">Source on GitHub</a>
-          </div>
-          <p class="fine">Published on <a href="https://www.npmjs.com/package/skillfold">npm</a>, MIT licensed.</p>
-        </div>
-        <a class="product-artifact poster" href="https://skillfold.botsmith.dev/" aria-label="skillfold: declare, pin, install (opens the docs)">
-          <img src="assets/skillfold.jpg" width="1280" height="720" alt="" loading="lazy">
-        </a>
-      </div>
-    </article>
-
     <section id="contact" class="about" aria-label="About and contact">
       <div class="wrap about-grid">
         <div>
           <h2 id="about-title">About</h2>
-          <p>botsmith is Byron Smith's studio in Auckland, New Zealand. Everything here is monitored and kept up to date.</p>
+          <p>Built and kept running from Auckland, New Zealand, by Byron Smith. Monitored and kept up to date.</p>
         </div>
         <div>
           <h2>Contact</h2>

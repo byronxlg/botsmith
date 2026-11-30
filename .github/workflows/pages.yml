@@ -68,6 +68,23 @@ jobs:
           [ "$routes" = "$listed" ] || { echo "ROUTES: catalog has $routes, the price list shows $listed"; fail=1; }
           [ "$fail" = 0 ]
 
+      - name: Check the page is only the front door to the data service
+        # botsmith.dev carries one product block, x402. polymarket-tui, tryai and skillfold left
+        # the page on 2026-11-30 (their own sites are unchanged) and must not come back as
+        # blocks, anchors or links. Route paths such as /polymarket/markets are not matched.
+        run: |
+          set -e
+          fail=0
+          blocks=$(grep -c '<article [^>]*class="product"' index.html || true)
+          [ "$blocks" = 1 ] || { echo "BLOCKS: expected one product block, found $blocks"; fail=1; }
+          grep -q '<article id="x402" class="product"' index.html || { echo "BLOCKS: the x402 block is missing"; fail=1; }
+          grep -q '<h1 id="hero-title">Real-time market signal for trading agents.</h1>' index.html || { echo "HERO: the h1 is not the data service line"; fail=1; }
+          if grep -n -i -E 'polymarket-tui|tryai|skillfold' index.html 404.html; then echo "REMOVED: a removed product is named on the page"; fail=1; fi
+          for a in $(grep -oh 'href="/\?#[^"]*"' index.html 404.html | sed 's/.*#\(.*\)"/\1/' | sort -u); do
+            grep -q "id=\"$a\"" index.html || { echo "ANCHOR: #$a has no target in index.html"; fail=1; }
+          done
+          [ "$fail" = 0 ]
+
   deploy:
     needs: check
     # Pushes to main deploy; a manual run deploys only when started from main.

@@ -27,8 +27,13 @@ Routing on the botsmith.dev zone.
 
 ## Files
 
-- [health.md](health.md) - what to check and what healthy looks like.
-- [recovery.md](recovery.md) - Pages, DNS, mail.
-- [dependencies.md](dependencies.md) - GitHub Pages, Cloudflare, SES.
-- [updates.md](updates.md) - how to change the site.
-- [incidents/](incidents/) - one file per incident.
+| File | |
+| --- | --- |
+| [change.md](change.md) | How to make a change |
+| [deploy.md](deploy.md) | How to release it |
+| [health-check.md](health-check.md) | How to tell it's working |
+| [diagnose.md](diagnose.md) | How to find what's wrong |
+| [escalation.md](escalation.md) | Who to tell |
+
+Reference: [dependencies.md](dependencies.md) (what it needs), [incidents/](incidents/) (what
+went wrong before).

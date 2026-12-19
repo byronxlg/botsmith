@@ -3,7 +3,7 @@ project: botsmith
 reviewed: 2026-10-08
 ---
 
-# Updates
+# How to release it
 
 ## Changing the site
 

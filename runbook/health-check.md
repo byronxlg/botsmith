@@ -3,7 +3,7 @@ project: botsmith
 reviewed: 2026-10-08
 ---
 
-# Health
+# How to tell it's working
 
 | id | check | healthy | where |
 | --- | --- | --- | --- |

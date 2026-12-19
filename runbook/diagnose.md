@@ -3,7 +3,7 @@ project: botsmith
 reviewed: 2026-10-08
 ---
 
-# Recovery
+# How to find what's wrong
 
 ## The site is down or stale
 
@@ -13,7 +13,7 @@ reviewed: 2026-10-08
 2. Pages settings: `gh api repos/byronxlg/botsmith/pages` should show `cname: botsmith.dev`,
    `https_enforced: true`, `build_type: workflow`. Restore with
    `gh api -X PUT repos/byronxlg/botsmith/pages -f cname=botsmith.dev -F https_enforced=true`.
-3. DNS: H4 in health.md. If the apex records are gone, they are recreated by the x402-services
+3. DNS: H4 in health-check.md. If the apex records are gone, they are recreated by the x402-services
    deploy workflow (push to its `main`, or `gh workflow run deploy.yml -R byronxlg/x402-services`).
    Never add them by hand in the Cloudflare dashboard.
 

@@ -3,7 +3,7 @@ project: botsmith
 tier: 3
 owner: byron
 lifecycle: production
-reviewed: 2026-10-08
+reviewed: 2026-12-20
 ---
 
 # botsmith runbook
@@ -34,6 +34,7 @@ Routing on the botsmith.dev zone.
 | [health-check.md](health-check.md) | How to tell it's working |
 | [diagnose.md](diagnose.md) | How to find what's wrong |
 | [escalation.md](escalation.md) | Who to tell |
+| [loops.md](loops.md) | How far an agent may go here |
 
 Reference: [dependencies.md](dependencies.md) (what it needs), [incidents/](incidents/) (what
 went wrong before).
